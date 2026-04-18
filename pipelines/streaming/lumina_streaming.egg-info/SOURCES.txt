@@ -1,0 +1,5 @@
+setup.py
+lumina_streaming.egg-info/PKG-INFO
+lumina_streaming.egg-info/SOURCES.txt
+lumina_streaming.egg-info/dependency_links.txt
+lumina_streaming.egg-info/top_level.txt

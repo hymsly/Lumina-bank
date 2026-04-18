@@ -1,0 +1,15 @@
+[
+ {"name":"transaction_id","type":"STRING"},
+ {"name":"customer_id","type":"STRING"},
+ {"name":"event_date","type":"DATE"},
+ {"name":"amount","type":"FLOAT"},
+ {"name":"transaction_type","type":"STRING"},
+ {"name":"channel","type":"STRING"},
+ {"name":"district","type":"STRING"},
+ {"name":"is_night","type":"INT64"},
+ {"name":"high_amount_flag","type":"INT64"},
+ {"name":"recent_tx_count","type":"INT64"},
+ {"name":"avg_amount_customer","type":"FLOAT"},
+ {"name":"fraud_rule_flag","type":"INT64"},
+ {"name":"label","type":"INT64"}
+]
